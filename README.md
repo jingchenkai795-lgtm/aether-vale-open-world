@@ -32,12 +32,21 @@ for shadow wisps after dark. A full day/night cycle runs while you
 explore; the minimap (top-right) marks crystals in cyan and the
 Beacon with a star.
 
+Combat has teeth: sword arcs with knockback, critical hits, a
+combo counter that rewards aggression, screen shake on impact,
+damage numbers and particle bursts. Death is gentle — you wake by
+the village fountain.
+
 ## World
 
-One continuous 150×150-tile valley: village with houses, fountain
-and lamps; a lake with palms; pine forests; flower meadows; a
-desert with cacti; snow peaks; paths connecting every region.
-Villagers wander, slimes and wisps hunt, chests sparkle.
+One continuous 150×150-tile valley: a living village with market
+stalls, banners, flower beds, a fountain and lamps that glow at
+dusk; Mirror Lake with foam-lined shores and depth shading; pine
+forests and layered-canopy oaks; flower meadows; a desert with
+cacti; snow peaks; paths connecting every region. Villagers
+wander, butterflies drift by day and fireflies rise at night,
+chimneys smoke, birds cross the sky, cloud shadows roll over the
+grass, and slimes and wisps hunt you after dark.
 
 ## Files
 
